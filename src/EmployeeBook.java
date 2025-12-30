@@ -39,13 +39,13 @@ public class EmployeeBook {
                 break;
             case "PROGRESSIVE":
                 for (short i = 0; i < count; i++) {
-                    int x = book[i].getSalary();
-                    if (x < 150) {
-                        taxes += x * 0.13;
-                    } else if (x < 350) {
-                        taxes += x * 0.17;
+                    int salary = book[i].getSalary();
+                    if (salary < 150) {
+                        taxes += salary * 0.13;
+                    } else if (salary < 350) {
+                        taxes += salary * 0.17;
                     } else {
-                        taxes += x * 0.21;
+                        taxes += salary * 0.21;
                     }
                 }
                 break;
